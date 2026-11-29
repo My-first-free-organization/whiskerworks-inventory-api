@@ -9,7 +9,7 @@ export interface TreatDispenserRequest {
 
 export class TreatDispenserService {
   private readonly log = new Logger('treat-dispenser');
-  private readonly maxRetries = 5;
+  private readonly maxRetries = 2;
 
   async handle(req: TreatDispenserRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
