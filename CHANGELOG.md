@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 149
-- inventory-api: maintenance and dependency updates (2026-11-29 14:09)
+## Sprint 155
+- inventory-api: maintenance and dependency updates (2026-12-02 07:59)
